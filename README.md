@@ -10,7 +10,8 @@ Computer science student at the Technical University of Košice (TUKE), Faculty 
 | [thsensor-micropython](https://github.com/sergey276/thsensor-micropython) | Low-power temperature and humidity sensor with MQTT telemetry, RTC, web configuration and a service terminal | MicroPython, Raspberry Pi Pico 2 W |
 | [sos112-emergency-prototype](https://github.com/sergey276/sos112-emergency-prototype) | Mobile-first 112 emergency report prototype, SK/EN, voice input, GPS-failure flow | React, Vite |
 | [ellen-game](https://github.com/sergey276/ellen-game) | 2D action/puzzle game inspired by *Alien* | Java, Gradle |
-
+| [telegram-fx-rates-bot](https://github.com/sergey276/telegram-fx-rates-bot) | Async Telegram bot with real-time currency and crypto rates (Monobank, PrivatBank, 6 exchanges), charts, price alerts and arbitrage estimates | Python, aiogram, aiohttp, PostgreSQL, Redis, Docker, pytest |
+| [ask-the-airport](https://github.com/sergey276/ask-the-airport) ([demo](https://ask-the-airport.vercel.app)) | 🏆 **Hackathon winner** (TUKE 2026, Team Minions): mobile web app that guides a first-time flyer from home to the gate and explains what to do when a flight changes. Fork of the team repo, my role: testing | Next.js, React, TypeScript, Tailwind, LLM-based Q&A |
 ## Coursework
 
 - [c-data-structures](https://github.com/sergey276/c-data-structures): lists, stacks, queues, trees, graphs, hash tables and sorting in C
