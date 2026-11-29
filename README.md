@@ -29,4 +29,5 @@ Computer science student at the Technical University of Košice (TUKE), Faculty 
 
 - Email: [ss7206478@gmail.com](mailto:ss7206478@gmail.com)
 - Telegram: [@Serhey2002I2007](https://t.me/Serhey2002I2007)
-
+- Devpost: [devpost.com/sergey276](https://devpost.com/sergey276)
+  
